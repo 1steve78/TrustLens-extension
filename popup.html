@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>TrustLens</title>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+
+  <link rel="stylesheet" href="popup.css" />
+</head>
+
+<body>
+  <div class="card">
+    <header class="header">
+      <div class="logo">
+        <i class="fa-solid fa-magnifying-glass-shield"></i>
+      </div>
+      <div>
+        <h1>TrustLens</h1>
+        <p class="tagline">Think before you trust</p>
+      </div>
+    </header>
+
+    <div class="site">
+      <span class="label">Current website</span>
+      <span id="url" class="url">Loading…</span>
+    </div>
+
+    <div id="score" class="score neutral">
+      <span class="score-value">--</span>
+      <span class="score-text">Trust Score</span>
+    </div>
+
+    <button id="scanBtn" class="primary-btn">
+      <i class="fa-solid fa-shield-check"></i>
+      Scan Website
+    </button>
+
+    <button id="reportBtn" class="secondary-btn">
+      <i class="fa-solid fa-flag"></i>
+      Report Site
+    </button>
+
+    <p id="status" class="status"></p>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
